@@ -10,7 +10,6 @@ This repository contains two Spring Boot microservices:
 Technologies used:
 - Java 17  
 - Spring Boot  
-- Spring Data JPA  
 - Maven  
 - H2 In-Memory Database  
 
